@@ -38,9 +38,9 @@ categories = ["utility"]
 tags = ["skyblock", "hypixel", "dungeons", "map"]
 
 [[versions]]
-version = "0.1.1-beta"
+version = "0.1.2-beta"
 published = "2026-12-25"
 game = "26.4.1"
-file = "dungeon-0.1.1-beta.hmod"
-sha256 = "29ba97ee45a21732133365500f933fb4013a53b6e8e8613e2bddc4942db391c6"
+file = "dungeon-0.1.2-beta.hmod"
+sha256 = "5035f05b6eb3364e06c188cac47cd5d988eda99f25cef5af3a830349c8569364"
 changelog = "First version."
